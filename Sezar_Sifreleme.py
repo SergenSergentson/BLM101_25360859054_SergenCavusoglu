@@ -17,7 +17,7 @@ from PySide6.QtCore import Qt
 class MainWindow(QWidget):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("PySide6 Düzen Örneği")
+        self.setWindowTitle("Sezar Sifreleme")
         self.resize(1200, 700)
 
         genel_font = QFont("Segoe UI", 14)
