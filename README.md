@@ -29,4 +29,4 @@ python Sezar_Sifreleme.py
 3. Sağ kutudaki şifreli metni çözmek için aynı anahtarı seçip **Cozumle** butonuna basın.
 
 ## Geliştirici
-* **[ADIN SOYADIN]** - [GITHUB VEYA İLETİŞİM LİNKİN]
+* **[Sergen Çavuşoğlu]** - [1.Sınıf]
