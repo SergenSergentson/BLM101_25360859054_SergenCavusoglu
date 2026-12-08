@@ -1,11 +1,9 @@
 # Sezar Şifreleme Uygulaması
 
-[------------------------------SEZAR SIFRELEME PROJESI---------------------
-Sezar sifrelemesi elimizde bulunan bir anahtar ile istedigimiz metni kaydirma islemi gerceklestirerek kullandigimiz bir sifreleme yontemidir 
- Python Projem olan sezar sifrelemesi icin python dilini ve pyside6(GUI)  kutuphanesini kullandim
+Sezar sifrelemesi elimizde bulunan bir anahtar ile istedigimiz metni kaydirma islemi gerceklestirerek kullandigimiz bir sifreleme yontemidir Python rojem olan sezar sifrelemesi icin python dilini ve pyside6(GUI) kutuphanesini kullandim
 
 
- sezar sifrelemesi icin gelistirdigim projenin kurulumu ve kullanimi icin assagadaki ]
+ sezar sifrelemesi icin gelistirdigim projenin kurulumu ve kullanimi icin assagadaki 
 
 ## Gereksinimler
 * Python 3.8+
